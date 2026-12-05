@@ -1,0 +1,5 @@
+Issue: Idk if the dragon server allows for CUDA use or if it needs to be slurm
+Solution: I'm adding CUDA-support, and worrying about slurm-support later
+
+Issue: Toxins in the same family can be almost identical, so it might be worth considering grouping them for TVT
+Solution: For the time being, we won't group them; later we could probably add a cluster-based split

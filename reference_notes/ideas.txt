@@ -1,0 +1,7 @@
+First iteration: remove proteins with no Cysteines
+    No Cysteine -> No DsB
+Second iteration: remove proteins with no DsBs
+    Would need to learn when the existence of Cysteine doesnt guarantee a DsB
+Third iteration: keep all proteins
+    In a perfect world
+>Let's start with First iteration.
