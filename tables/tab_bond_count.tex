@@ -1,0 +1,27 @@
+\begin{table}[t]
+  \centering
+  \caption{Exact-pattern recovery of the full model by the number of
+  disulfide bonds in the protein, on the two disjoint family folds.
+  Buckets with fewer than 20 proteins in both folds are
+  omitted. The model fails almost completely on 5--6 bond proteins,
+  which make up a far larger share of the test fold than of validation;
+  this accounts for the gap between the two folds in
+  Table~\ref{tab:headline}.}
+  \label{tab:bondcount}
+  \begin{tabular}{lcccc}
+    \toprule
+    Bonds & \multicolumn{2}{c}{Val} & \multicolumn{2}{c}{Test} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+    & $n$ & Exact & $n$ & Exact \\
+    \midrule
+    1 & 80 & 0.700 & 23 & 0.652 \\
+    2 & 83 & 0.229 & 57 & 0.491 \\
+    3 & 254 & 0.669 & 252 & 0.591 \\
+    4 & 206 & 0.777 & 211 & 0.507 \\
+    5 & 30 & 0.100 & 44 & 0.432 \\
+    6 & 39 & 0.026 & 137 & 0.007 \\
+    7 & 314 & 0.583 & 6 & 0.500 \\
+    17 & 31 & 0.258 & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+  \centering
+  \caption{Evaluation folds. \emph{Pairs} counts all candidate
+  cysteine pairs, \emph{Pos.} those that are truly bonded, and
+  \emph{Base rate} their ratio -- the precision a trivial ranker
+  attains. \emph{Ceiling} is the exact-pattern accuracy attainable by
+  the maximum-weight matching decoder given perfect scores.}
+  \label{tab:splits}
+  \begin{tabular}{llrrrcc}
+    \toprule
+    Split & Fold & Proteins & Pairs & Pos. & Base rate & Ceiling \\
+    \midrule
+    Random & Validation & 896 & 36992 & 3395 & 0.0918 & 0.9967 \\
+     & Test & 896 & 37487 & 3419 & 0.0912 & 0.9944 \\
+    \midrule
+    Family & Validation & 1056 & 78560 & 5163 & 0.0657 & 0.9981 \\
+     & Test & 750 & 31531 & 3052 & 0.0968 & 0.9933 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

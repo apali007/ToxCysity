@@ -1,0 +1,23 @@
+\begin{table}[t]
+  \centering
+  \caption{Baseline and full model on both evaluation splits. The
+  family split holds out whole toxin families, so its test fold shares
+  no family with training or validation. Validation and test are
+  reported together because, under the family split, they form two
+  disjoint family folds and their spread reflects family composition
+  (Fig.~\ref{fig:bondcount}).}
+  \label{tab:headline}
+  \begin{tabular}{llccccc}
+    \toprule
+    & & \multicolumn{2}{c}{AUPRC} & Matched F1 & \multicolumn{2}{c}{Exact pattern} \\
+    \cmidrule(lr){3-4} \cmidrule(lr){5-5} \cmidrule(lr){6-7}
+    Split & Model & Val & Test & Test & Val & Test \\
+    \midrule
+    Random & V0 baseline & 0.493 & 0.450 & 0.513 & 0.377 & 0.326 \\
+     & V4 full & 0.930 & 0.924 & 0.888 & 0.826 & 0.818 \\
+    \midrule
+    Family & V0 baseline & 0.129 & 0.189 & 0.263 & 0.078 & 0.148 \\
+     & V4 full & 0.753 & 0.549 & 0.495 & 0.568 & 0.429 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

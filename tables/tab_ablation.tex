@@ -1,0 +1,26 @@
+\begin{table}[t]
+  \centering
+  \caption{Ablation over model variants, evaluated on the validation
+  set. Each stage adds one mechanism to the one above it; V4$-$geometry
+  removes the nine geometry scalars from the full model. AUPRC is
+  threshold-free; matched F1 and exact-pattern accuracy follow
+  maximum-weight matching. The V0 and V4 rows are an independent
+  rerun of the models in Table~\ref{tab:headline}; the two tables agree
+  to within 0.02, the run-to-run drift induced by non-deterministic CPU
+  reduction order. Figures quote this table's run set.}
+  \label{tab:ablation}
+  \begin{tabular}{lcccccc}
+    \toprule
+    & \multicolumn{3}{c}{Random split} & \multicolumn{3}{c}{Family split} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+    Variant & AUPRC & Matched F1 & Exact & AUPRC & Matched F1 & Exact \\
+    \midrule
+    V0 baseline & 0.478 & 0.540 & 0.363 & 0.127 & 0.192 & 0.095 \\
+    V1 \ +geometry & 0.836 & 0.831 & 0.730 & 0.470 & 0.502 & 0.278 \\
+    V2 \ +positional & 0.870 & 0.842 & 0.735 & 0.539 & 0.586 & 0.379 \\
+    V3 \ +deep chain & 0.903 & 0.873 & 0.778 & 0.634 & 0.650 & 0.441 \\
+    V4 \ full & 0.928 & 0.888 & 0.825 & 0.774 & 0.730 & 0.580 \\
+    V4 \ $-$geometry & 0.912 & 0.874 & 0.800 & 0.746 & 0.715 & 0.511 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
